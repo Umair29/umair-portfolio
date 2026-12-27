@@ -1,35 +1,33 @@
-
-# ==========================================
-# UMAIR PORTFOLIO - DECAP CMS
-# ==========================================
-
 backend:
   name: github
   repo: umair29/umair-portfolio
   branch: main
 
-# Uploaded media
-media_folder: "images/uploads"
-public_folder: "images/uploads"
+site_url: https://umair29.github.io/umair-portfolio
 
-# Save directly to main for now
+# Upload location inside the repository
+media_folder: "images/uploads"
+
+# Public URL on GitHub Pages
+public_folder: "/umair-portfolio/images/uploads"
+
 publish_mode: simple
 
 collections:
 
-  # ----------------------------------------
-  # 1. WORLD OF THE ABSURD
-  # ----------------------------------------
+  # ======================================
+  # WORLD OF THE ABSURD
+  # ======================================
 
   - name: "absurd"
     label: "World of the Absurd"
     files:
       - name: "devlog"
         label: "Game Devlog"
-        file: "absurd-devlog.json"
+        file: "data/absurd-devlog.json"
         format: json
         fields:
-          - label: "Video"
+          - label: "Game Video"
             name: "video"
             widget: "file"
             required: false
@@ -46,20 +44,30 @@ collections:
             name: "entries"
             widget: "list"
             fields:
-              - { label: "Image or Video", name: "src", widget: "file", required: false }
-              - { label: "Heading", name: "title", widget: "string", required: false }
-              - { label: "Description", name: "text", widget: "text" }
+              - label: "Image or Video"
+                name: "src"
+                widget: "file"
+                required: false
 
-  # ----------------------------------------
-  # 2. BETWEEN THE PAGES
-  # ----------------------------------------
+              - label: "Heading"
+                name: "title"
+                widget: "string"
+                required: false
+
+              - label: "Description"
+                name: "text"
+                widget: "text"
+
+  # ======================================
+  # BETWEEN THE PAGES
+  # ======================================
 
   - name: "reading_writing"
     label: "Between the Pages"
     files:
       - name: "reading"
         label: "Reading & Writing"
-        file: "between-the-pages.json"
+        file: "data/between-the-pages.json"
         format: json
         fields:
           - label: "Entries"
@@ -73,19 +81,24 @@ collections:
                   - { label: "Reading", value: "Reading" }
                   - { label: "Writing", value: "Writing" }
 
-              - { label: "Title", name: "title", widget: "string" }
-              - { label: "Note", name: "note", widget: "text" }
+              - label: "Title"
+                name: "title"
+                widget: "string"
 
-  # ----------------------------------------
-  # 3. LIFING
-  # ----------------------------------------
+              - label: "Note"
+                name: "note"
+                widget: "text"
+
+  # ======================================
+  # LIFING
+  # ======================================
 
   - name: "lifing"
     label: "Lifing"
     files:
       - name: "gallery"
         label: "Life Gallery"
-        file: "lifing.json"
+        file: "data/lifing.json"
         format: json
         fields:
           - label: "Gallery Items"
@@ -100,19 +113,25 @@ collections:
                   - { label: "Video", value: "video" }
                   - { label: "Note", value: "note" }
 
-              - { label: "Media File", name: "src", widget: "file", required: false }
-              - { label: "Caption / Note", name: "text", widget: "text" }
+              - label: "Media File"
+                name: "src"
+                widget: "file"
+                required: false
 
-  # ----------------------------------------
-  # 4. MADE BY ME
-  # ----------------------------------------
+              - label: "Caption / Note"
+                name: "text"
+                widget: "text"
+
+  # ======================================
+  # MADE BY ME
+  # ======================================
 
   - name: "made_by_me"
     label: "Made by Me"
     files:
       - name: "artwork"
         label: "My Artwork"
-        file: "made-by-me.json"
+        file: "data/made-by-me.json"
         format: json
         fields:
           - label: "Artwork"
@@ -126,5 +145,11 @@ collections:
                   - { label: "3D", value: "3D" }
                   - { label: "2D", value: "2D" }
 
-              - { label: "Artwork File", name: "src", widget: "file", required: false }
-              - { label: "Caption", name: "caption", widget: "string" }
+              - label: "Artwork File"
+                name: "src"
+                widget: "file"
+                required: false
+
+              - label: "Caption"
+                name: "caption"
+                widget: "string"
