@@ -1,0 +1,130 @@
+
+# ==========================================
+# UMAIR PORTFOLIO - DECAP CMS
+# ==========================================
+
+backend:
+  name: github
+  repo: umair29/umair-portfolio
+  branch: main
+
+# Uploaded media
+media_folder: "images/uploads"
+public_folder: "images/uploads"
+
+# Save directly to main for now
+publish_mode: simple
+
+collections:
+
+  # ----------------------------------------
+  # 1. WORLD OF THE ABSURD
+  # ----------------------------------------
+
+  - name: "absurd"
+    label: "World of the Absurd"
+    files:
+      - name: "devlog"
+        label: "Game Devlog"
+        file: "absurd-devlog.json"
+        format: json
+        fields:
+          - label: "Video"
+            name: "video"
+            widget: "file"
+            required: false
+
+          - label: "About the Game"
+            name: "about"
+            widget: "list"
+            field:
+              label: "Paragraph"
+              name: "paragraph"
+              widget: "text"
+
+          - label: "Gallery Entries"
+            name: "entries"
+            widget: "list"
+            fields:
+              - { label: "Image or Video", name: "src", widget: "file", required: false }
+              - { label: "Heading", name: "title", widget: "string", required: false }
+              - { label: "Description", name: "text", widget: "text" }
+
+  # ----------------------------------------
+  # 2. BETWEEN THE PAGES
+  # ----------------------------------------
+
+  - name: "reading_writing"
+    label: "Between the Pages"
+    files:
+      - name: "reading"
+        label: "Reading & Writing"
+        file: "between-the-pages.json"
+        format: json
+        fields:
+          - label: "Entries"
+            name: "items"
+            widget: "list"
+            fields:
+              - label: "Type"
+                name: "kind"
+                widget: "select"
+                options:
+                  - { label: "Reading", value: "Reading" }
+                  - { label: "Writing", value: "Writing" }
+
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Note", name: "note", widget: "text" }
+
+  # ----------------------------------------
+  # 3. LIFING
+  # ----------------------------------------
+
+  - name: "lifing"
+    label: "Lifing"
+    files:
+      - name: "gallery"
+        label: "Life Gallery"
+        file: "lifing.json"
+        format: json
+        fields:
+          - label: "Gallery Items"
+            name: "items"
+            widget: "list"
+            fields:
+              - label: "Content Type"
+                name: "type"
+                widget: "select"
+                options:
+                  - { label: "Photo", value: "photo" }
+                  - { label: "Video", value: "video" }
+                  - { label: "Note", value: "note" }
+
+              - { label: "Media File", name: "src", widget: "file", required: false }
+              - { label: "Caption / Note", name: "text", widget: "text" }
+
+  # ----------------------------------------
+  # 4. MADE BY ME
+  # ----------------------------------------
+
+  - name: "made_by_me"
+    label: "Made by Me"
+    files:
+      - name: "artwork"
+        label: "My Artwork"
+        file: "made-by-me.json"
+        format: json
+        fields:
+          - label: "Artwork"
+            name: "items"
+            widget: "list"
+            fields:
+              - label: "Category"
+                name: "kind"
+                widget: "select"
+                options:
+                  - { label: "3D", value: "3D" }
+                  - { label: "2D", value: "2D" }
+
+              - { label: "Artwork File", name: "src", widget: "file", required: false }
+              - { label: "Caption", name: "caption", widget: "string" }
