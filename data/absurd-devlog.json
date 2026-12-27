@@ -1,4 +1,3 @@
-
 {
   "video": "https://www.youtube.com/embed/8ya9EhvcNsA",
   "about": [
@@ -12,7 +11,7 @@
       "text": "[A few lines about what this picture shows.]"
     },
     {
-      "src": "",
+      "src": "/umair-portfolio/images/uploads/ms-animations5.gif",
       "title": "[Optional heading]",
       "text": "[Another picture, another note.]"
     },
