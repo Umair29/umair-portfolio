@@ -1,56 +1,58 @@
-[
-  { 
-    "type": "photo", 
-    "src": "images/pic_1.jpg", 
-    "text": "Could be a cool Album cover" 
-  },
-  {
-    "type": "video",
-    "src": "images/vid_1.mp4",
-    "text": "Walking the yellow"
-  },
-  {
-    "type": "note",
-    "text": "[What was that!?]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_2.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_3.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_4.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_5.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_6.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_7.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_8.jpg",
-    "text": "[One more moment.]"
-  },
-  {
-    "type": "photo",
-    "src": "images/pic_8.jpg",
-    "text": "[One more moment.]"
-  }
-]
+{
+  "items": [
+    {
+      "type": "photo",
+      "src": "images/pic_1.jpg",
+      "text": "Could be a cool Album cover"
+    },
+    {
+      "type": "video",
+      "src": "images/vid_1.mp4",
+      "text": "Walking the yellow"
+    },
+    {
+      "type": "note",
+      "text": "[What was that!?]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_2.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_3.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_4.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_5.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_6.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_7.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_8.jpg",
+      "text": "[One more moment.]"
+    },
+    {
+      "type": "photo",
+      "src": "images/pic_8.jpg",
+      "text": "[One more moment.]"
+    }
+  ]
+}
