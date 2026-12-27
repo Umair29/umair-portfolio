@@ -1,7 +1,7 @@
 backend:
-  name: github
-  repo: umair29/umair-portfolio
-  branch: main
+  name: turbo-github
+  turbo_site_id: 69366894-5426-45d0-8bc9-c3a30ff13801
+
 
 site_url: https://umair29.github.io/umair-portfolio
 
