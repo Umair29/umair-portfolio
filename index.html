@@ -7,7 +7,7 @@
 <meta name="description" content="Portfolio of Umair: World of the Absurd, A Bloody Affair, a self-help app, and hobby work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,17 +21,18 @@
 </nav>
 
 <main>
-<section class="room" id="hello" data-bg="#c9b8f0" data-ink="#1b1030" data-accent="#ff5a36">
+<section class="room" id="hello" data-bg="#ffffff" data-ink="#111111" data-accent="#111111">
   <div class="wrap">
+    <span class="plaque">White Space</span><br>
     <h1 aria-label="Umair"><span>U</span><span>m</span><span>a</span><span>i</span><span>r</span></h1>
     <p class="lede">I make small, strange games and a few gentle tools. Software engineering student, builder in Godot, collector of odd ideas.</p>
-    <p><a class="btn" href="#selfhelp">Walk the rooms</a></p>
+    <p><a class="btn" href="#selfhelp">▶ Enter Headspace</a></p>
   </div>
 </section>
 
-<section class="room" id="selfhelp" data-bg="#bfe3cf" data-ink="#12392b" data-accent="#e0562b">
+<section class="room" id="selfhelp" data-bg="#cfe8ff" data-ink="#1a2a5e" data-accent="#d63a74">
   <div class="wrap">
-    <span class="plaque">App</span>
+    <span class="plaque">Headspace · App</span>
     <h2>Small steps, kept small.</h2>
     <p>[Replace with your app’s name and one honest sentence: who it helps and what it does for them.]</p>
     <p>[Describe the problem you wanted to fix, and the one feature you are proudest of.]</p>
@@ -40,24 +41,24 @@
   </div>
 </section>
 
-<section class="room" id="absurd" data-bg="#ffb3c7" data-ink="#0c4a4a" data-accent="#0c4a4a">
+<section class="room" id="absurd" data-bg="#ffe9a8" data-ink="#4a2c6b" data-accent="#7a4bd1">
   <div class="blob" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="plaque">Game</span>
+    <span class="plaque">Headspace · Game</span>
     <h2>World of the <em>Absurd</em></h2>
     <p>[A two-sentence pitch. What does the player do, and what makes it ridiculous in a good way?]</p>
     <!-- Put your GIF at images/absurd-gameplay.gif. Until it exists, a striped frame shows instead. -->
     <div class="shotframe"><img src="images/absurd-gameplay.gif" alt="A short clip of World of the Absurd gameplay" onerror="this.remove()"></div>
     <ul class="tags"><li>Godot</li><li>2D</li><li>[Genre]</li></ul>
-    <a class="btn" href="#" style="color:#ffb3c7">Play it</a><a class="btn ghost" href="absurd-devlog.html">Devlog</a>
+    <a class="btn" href="#">Play it</a><a class="btn ghost" href="absurd-devlog.html">Devlog</a>
   </div>
 </section>
 
-<section class="room" id="affair" data-bg="#1a0508" data-ink="#e9d5cf" data-accent="#c3111f">
+<section class="room" id="affair" data-bg="#0a0a0a" data-ink="#f2f2f2" data-accent="#d00000">
   <svg class="drip" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V24H1130c-8 0-8 8-8 20s-12 20-18 0-2-20-10-20H900c-8 0-6 10-6 30s-14 24-20 0-2-30-12-30H560c-10 0-8 12-8 26s-14 16-18 0-2-26-10-26H250c-8 0-8 6-8 16s-12 14-16 0-2-16-10-16H0Z"/></svg>
   <div class="wrap wide"><div class="split">
     <div class="top">
-      <span class="plaque">Game, in progress</span>
+      <span class="plaque">Black Space · In progress</span>
       <h2>A Bloody Affair</h2>
       <p>[Set the scene in two or three sentences. Who is the player, and what has gone wrong?]</p>
     </div>
@@ -70,7 +71,7 @@
   </div></div>
 </section>
 
-<section class="room" id="side" data-bg="#bfd8f5" data-ink="#10284a" data-accent="#e8472e">
+<section class="room" id="side" data-bg="#ffd9ec" data-ink="#5a2a5a" data-accent="#c2398a">
   <div class="wrap">
     <span class="plaque">Side rooms</span>
     <h2>Things I make for fun.</h2>
@@ -82,7 +83,7 @@
     </div>
   </div>
 </section>
-<section class="room" id="about" data-bg="#f3d98b" data-ink="#3b1f0a" data-accent="#b3261e">
+<section class="room" id="about" data-bg="#e3d7ff" data-ink="#3a2a73" data-accent="#6c4ad8">
   <div class="wrap">
     <span class="plaque">About</span>
     <h2>Who’s behind the rooms.</h2>
@@ -108,7 +109,7 @@
 </section>
 </main>
 
-<footer class="room" id="contact" data-bg="#c9b8f0" data-ink="#1b1030" data-accent="#ff5a36">
+<footer class="room" id="contact" data-bg="#ffffff" data-ink="#111111" data-accent="#111111">
   <div class="wrap">
     <h2>Say hello.</h2>
     <div class="links">
@@ -135,6 +136,17 @@ const io = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.55 });
 rooms.forEach(r => io.observe(r));
+
+const lede = document.querySelector(".lede");
+if (lede && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const full = lede.textContent.trim();
+  lede.textContent = "";
+  const sr = document.createElement("span"); sr.className = "sr"; sr.textContent = full;
+  const vis = document.createElement("span"); vis.setAttribute("aria-hidden", "true");
+  lede.append(sr, vis);
+  let i = 0;
+  const t = setInterval(() => { vis.textContent = full.slice(0, ++i); if (i >= full.length) clearInterval(t); }, 28);
+}
 </script>
 </body>
 </html>
