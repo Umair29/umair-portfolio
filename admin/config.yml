@@ -2,7 +2,6 @@ backend:
   name: turbo-github
   turbo_site_id: 69366894-5426-45d0-8bc9-c3a30ff13801
 
-
 site_url: https://umair29.github.io/umair-portfolio
 
 # Upload location inside the repository
@@ -18,7 +17,6 @@ collections:
   # ======================================
   # WORLD OF THE ABSURD
   # ======================================
-
   - name: "absurd"
     label: "World of the Absurd"
     files:
@@ -31,10 +29,12 @@ collections:
             name: "video"
             widget: "file"
             required: false
+            hint: "Upload an .mp4 (H.264, under 25 MB), or paste a YouTube embed link like https://www.youtube.com/embed/VIDEO_ID"
 
           - label: "About the Game"
             name: "about"
             widget: "list"
+            label_singular: "Paragraph"
             field:
               label: "Paragraph"
               name: "paragraph"
@@ -43,11 +43,14 @@ collections:
           - label: "Gallery Entries"
             name: "entries"
             widget: "list"
+            label_singular: "Entry"
+            summary: "{{fields.title}} {{fields.text}}"
             fields:
-              - label: "Image or Video"
+              - label: "Image"
                 name: "src"
                 widget: "file"
                 required: false
+                hint: "Leave empty to show a colored placeholder"
 
               - label: "Heading"
                 name: "title"
@@ -61,7 +64,6 @@ collections:
   # ======================================
   # BETWEEN THE PAGES
   # ======================================
-
   - name: "reading_writing"
     label: "Between the Pages"
     files:
@@ -73,6 +75,8 @@ collections:
           - label: "Entries"
             name: "items"
             widget: "list"
+            label_singular: "Entry"
+            summary: "{{fields.kind}}: {{fields.title}}"
             fields:
               - label: "Type"
                 name: "kind"
@@ -90,20 +94,21 @@ collections:
                 widget: "text"
 
   # ======================================
-  # LIFING
+  # SENTIENCE
   # ======================================
-
-  - name: "lifing"
-    label: "Lifing"
+  - name: "sentience"
+    label: "Sentience"
     files:
       - name: "gallery"
-        label: "Life Gallery"
-        file: "data/lifing.json"
+        label: "Sentience Gallery"
+        file: "data/sentience.json"
         format: json
         fields:
           - label: "Gallery Items"
             name: "items"
             widget: "list"
+            label_singular: "Item"
+            summary: "{{fields.type}}: {{fields.text}}"
             fields:
               - label: "Content Type"
                 name: "type"
@@ -117,6 +122,7 @@ collections:
                 name: "src"
                 widget: "file"
                 required: false
+                hint: "Not needed for a Note. Videos should be .mp4 (H.264)."
 
               - label: "Caption / Note"
                 name: "text"
@@ -125,7 +131,6 @@ collections:
   # ======================================
   # MADE BY ME
   # ======================================
-
   - name: "made_by_me"
     label: "Made by Me"
     files:
@@ -137,6 +142,8 @@ collections:
           - label: "Artwork"
             name: "items"
             widget: "list"
+            label_singular: "Piece"
+            summary: "{{fields.kind}}: {{fields.caption}}"
             fields:
               - label: "Category"
                 name: "kind"
